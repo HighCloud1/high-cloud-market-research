@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "high-cloud-market-research"
+version = "0.1.0"
+description = "Offline, transparent educational stock market research tools"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial :: Investment",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+high-cloud-market-research = "high_cloud_market_research.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["high_cloud_market_research*"]
